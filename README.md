@@ -1,0 +1,3 @@
+# canal-videos
+
+Arquivos temporários.
